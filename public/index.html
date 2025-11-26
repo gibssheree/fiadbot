@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Riwayat Chat WhatsApp</title>
+        <link rel="stylesheet" href="/styles.css" />
+    </head>
+    <body>
+        <main class="app-shell">
+            <header>
+                <h1>Riwayat Chat WhatsApp</h1>
+                <p>
+                    Halaman ini menampilkan histori pertanyaan dan jawaban bot
+                    Gemini.
+                </p>
+            </header>
+
+            <div class="history-controls">
+                <button
+                    id="refresh-history"
+                    class="button button--ghost"
+                    type="button"
+                >
+                    Muat Ulang
+                </button>
+                <button
+                    id="clear-history"
+                    class="button button--danger"
+                    type="button"
+                >
+                    Hapus Semua
+                </button>
+            </div>
+
+            <section id="history" aria-live="polite"></section>
+        </main>
+
+        <script src="/scripts/history.js" type="module"></script>
+    </body>
+</html>
